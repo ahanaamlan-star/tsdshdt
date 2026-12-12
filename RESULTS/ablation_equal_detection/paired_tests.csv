@@ -1,0 +1,64 @@
+cell,comparison,kind,metric,n_pairs,mean_diff,test,p,p_holm,dz
+"mixed+collusion,equal-probes",A1 - A0,vs_first,mttr_s,30,0.5001241701666738,paired t-test,9.344243982374131e-146,5.326219069953254e-144,92242.24812204942
+"mixed+collusion,equal-probes",A1 - A0,vs_first,availability,30,-0.0050012417016667325,paired t-test,9.3442440286158e-146,5.326219069953254e-144,-92242.24810630885
+"mixed+collusion,equal-probes",A1 - A0,vs_first,benign_loss_rate,30,-0.5877119938888931,Wilcoxon signed-rank,1.862645149230957e-09,4.842877388000488e-08,-8.033928986721412
+"mixed+collusion,equal-probes",A1 - A0,vs_first,contamination_rate,30,0.5678622086626917,Wilcoxon signed-rank,1.726772765612998e-06,3.626222807787296e-05,9.319638947047201
+"mixed+collusion,equal-probes",A1 - A0,vs_first,zone_mean_mae,30,-0.25234700582252273,paired t-test,1.3784197644820716e-13,4.273101269894422e-12,-2.365296574848726
+"mixed+collusion,equal-probes",A1 - A0,vs_first,replay_success_rate,0,nan,none,nan,nan,nan
+"mixed+collusion,equal-probes",A1 - A0,vs_first,mttd_s,30,1.1842378929335003e-16,identical,1.0,1.0,0.0
+"mixed+collusion,equal-probes",A2 - A0,vs_first,mttr_s,30,1.0922526157963035,paired t-test,2.0439289931578252e-25,8.584501771262865e-24,6.463538050418831
+"mixed+collusion,equal-probes",A2 - A0,vs_first,availability,30,-0.010922526157963035,paired t-test,2.0439289931586377e-25,8.584501771262865e-24,-6.463538050418739
+"mixed+collusion,equal-probes",A2 - A0,vs_first,benign_loss_rate,30,-0.8332312130020547,paired t-test,1.728595079544312e-44,9.507272937493716e-43,-29.69812464700159
+"mixed+collusion,equal-probes",A2 - A0,vs_first,contamination_rate,30,0.7806302312922281,paired t-test,3.3040559332616816e-40,1.6850685259634577e-38,21.128651181933396
+"mixed+collusion,equal-probes",A2 - A0,vs_first,zone_mean_mae,30,-0.24779540611232032,paired t-test,9.781442348177917e-13,2.7388038574898168e-11,-2.1839949865275328
+"mixed+collusion,equal-probes",A2 - A0,vs_first,replay_success_rate,0,nan,none,nan,nan,nan
+"mixed+collusion,equal-probes",A2 - A0,vs_first,mttd_s,30,-5.921189464667501e-17,identical,1.0,1.0,0.0
+"mixed+collusion,equal-probes",A3 - A0,vs_first,mttr_s,30,0.9888434532592671,paired t-test,3.10936727212537e-26,1.3681215997351629e-24,6.906548602639834
+"mixed+collusion,equal-probes",A3 - A0,vs_first,availability,30,-0.009888434532592678,paired t-test,3.109367272126517e-26,1.3681215997351629e-24,-6.906548602639743
+"mixed+collusion,equal-probes",A3 - A0,vs_first,benign_loss_rate,30,-0.8278156390900774,paired t-test,1.8199819463435037e-44,9.537292514941458e-43,-29.645357731707765
+"mixed+collusion,equal-probes",A3 - A0,vs_first,contamination_rate,30,0.1346851258387803,Wilcoxon signed-rank,1.862645149230957e-09,4.842877388000488e-08,1.5575269598776746
+"mixed+collusion,equal-probes",A3 - A0,vs_first,zone_mean_mae,30,-0.5439414360908253,paired t-test,2.0101654521161023e-21,7.839645263252799e-20,-4.660641070064822
+"mixed+collusion,equal-probes",A3 - A0,vs_first,replay_success_rate,0,nan,none,nan,nan,nan
+"mixed+collusion,equal-probes",A3 - A0,vs_first,mttd_s,30,-5.921189464667501e-17,identical,1.0,1.0,0.0
+"mixed+collusion,equal-probes",A4 - A0,vs_first,mttr_s,30,-0.7547188638148068,Wilcoxon signed-rank,0.10483990423381329,1.0,-0.3504635992579325
+"mixed+collusion,equal-probes",A4 - A0,vs_first,availability,30,0.007547188638148072,Wilcoxon signed-rank,0.10483990423381329,1.0,0.3504635992579329
+"mixed+collusion,equal-probes",A4 - A0,vs_first,benign_loss_rate,30,-0.8278291613299774,paired t-test,1.7661652805447145e-44,9.537292514941458e-43,-29.67609013514844
+"mixed+collusion,equal-probes",A4 - A0,vs_first,contamination_rate,30,0.13492823554400743,Wilcoxon signed-rank,1.7333066441991056e-06,3.626222807787296e-05,1.5760829301607864
+"mixed+collusion,equal-probes",A4 - A0,vs_first,zone_mean_mae,30,-0.5441568445028929,paired t-test,3.693005832975918e-21,1.4033422165308487e-19,-4.559704083510349
+"mixed+collusion,equal-probes",A4 - A0,vs_first,replay_success_rate,0,nan,none,nan,nan,nan
+"mixed+collusion,equal-probes",A4 - A0,vs_first,mttd_s,30,-5.921189464667501e-17,identical,1.0,1.0,0.0
+"mixed+collusion,equal-probes",A5 - A0,vs_first,mttr_s,30,-6.854405754679833,Wilcoxon signed-rank,1.862645149230957e-09,4.842877388000488e-08,-4.056043518111839
+"mixed+collusion,equal-probes",A5 - A0,vs_first,availability,30,0.030346869748978877,Wilcoxon signed-rank,1.862645149230957e-09,4.842877388000488e-08,1.4154504072485299
+"mixed+collusion,equal-probes",A5 - A0,vs_first,benign_loss_rate,30,-0.8279154656810197,paired t-test,1.770180065902571e-44,9.537292514941458e-43,-29.67376423745008
+"mixed+collusion,equal-probes",A5 - A0,vs_first,contamination_rate,30,0.15302124568213918,paired t-test,5.977714033117147e-11,1.6139827889416297e-09,1.83371949092502
+"mixed+collusion,equal-probes",A5 - A0,vs_first,zone_mean_mae,30,-0.5328727219227408,paired t-test,1.8161391765778903e-21,7.264556706311561e-20,-4.677684114401444
+"mixed+collusion,equal-probes",A5 - A0,vs_first,replay_success_rate,0,nan,none,nan,nan,nan
+"mixed+collusion,equal-probes",A5 - A0,vs_first,mttd_s,30,-6.419023519374284,paired t-test,5.810581764289063e-35,2.9052908821445314e-33,-13.912701079988326
+"mixed+collusion,equal-probes",A2 - A1,vs_previous,mttr_s,30,0.5921284456296296,paired t-test,5.002398737316963e-18,1.750839558060937e-16,3.504026909797325
+"mixed+collusion,equal-probes",A2 - A1,vs_previous,availability,30,-0.005921284456296302,paired t-test,5.0023987373177605e-18,1.750839558060937e-16,-3.504026909797304
+"mixed+collusion,equal-probes",A2 - A1,vs_previous,benign_loss_rate,30,-0.24551921911316174,paired t-test,3.599546092165151e-18,1.2958365931794542e-16,-3.5470407235898604
+"mixed+collusion,equal-probes",A2 - A1,vs_previous,contamination_rate,30,0.21276802262953645,paired t-test,3.886780671713509e-19,1.4381088485339983e-17,3.8501695391641384
+"mixed+collusion,equal-probes",A2 - A1,vs_previous,zone_mean_mae,30,0.004551599710202475,paired t-test,0.5982147695120125,1.0,0.09727999359619542
+"mixed+collusion,equal-probes",A2 - A1,vs_previous,replay_success_rate,0,nan,none,nan,nan,nan
+"mixed+collusion,equal-probes",A2 - A1,vs_previous,mttd_s,30,-1.7763568394002506e-16,identical,1.0,1.0,0.0
+"mixed+collusion,equal-probes",A3 - A2,vs_previous,mttr_s,30,-0.103409162537036,paired t-test,4.4954718009217663e-13,1.3486415402765299e-11,-2.254722009951337
+"mixed+collusion,equal-probes",A3 - A2,vs_previous,availability,30,0.0010340916253703555,paired t-test,4.4954718009252126e-13,1.3486415402765299e-11,2.2547220099512675
+"mixed+collusion,equal-probes",A3 - A2,vs_previous,benign_loss_rate,30,0.005415573911977329,paired t-test,1.5991117721515068e-17,5.277068848099972e-16,3.3556946410598014
+"mixed+collusion,equal-probes",A3 - A2,vs_previous,contamination_rate,30,-0.6459451054534479,paired t-test,2.2959144699130568e-29,1.0790798008591366e-27,-8.890225633777773
+"mixed+collusion,equal-probes",A3 - A2,vs_previous,zone_mean_mae,30,-0.2961460299785051,paired t-test,2.731907710621242e-27,1.229358469779559e-25,-7.522084213232856
+"mixed+collusion,equal-probes",A3 - A2,vs_previous,replay_success_rate,30,-0.005658127824357066,paired t-test,8.932344890816325e-15,2.858350365061224e-13,-2.636292640167379
+"mixed+collusion,equal-probes",A3 - A2,vs_previous,mttd_s,30,0.0,identical,1.0,1.0,0.0
+"mixed+collusion,equal-probes",A4 - A3,vs_previous,mttr_s,30,-1.7435623170740742,Wilcoxon signed-rank,0.0014737808438751421,0.02652805518975256,-0.7843456010236508
+"mixed+collusion,equal-probes",A4 - A3,vs_previous,availability,30,0.017435623170740752,Wilcoxon signed-rank,0.0014737808438751421,0.02652805518975256,0.7843456010236511
+"mixed+collusion,equal-probes",A4 - A3,vs_previous,benign_loss_rate,30,-1.3522239899902446e-05,Wilcoxon signed-rank,0.49896229860376107,1.0,-0.11767734468499788
+"mixed+collusion,equal-probes",A4 - A3,vs_previous,contamination_rate,30,0.00024310970522715137,Wilcoxon signed-rank,0.9187600955117996,1.0,0.017941244958493453
+"mixed+collusion,equal-probes",A4 - A3,vs_previous,zone_mean_mae,30,-0.00021540841206766728,Wilcoxon signed-rank,0.7536837177261574,1.0,-0.02439031222165392
+"mixed+collusion,equal-probes",A4 - A3,vs_previous,replay_success_rate,30,-0.0002525385590031237,Wilcoxon signed-rank,0.05462393825457164,0.8193590738185745,-0.37750150039537705
+"mixed+collusion,equal-probes",A4 - A3,vs_previous,mttd_s,30,0.0,identical,1.0,1.0,0.0
+"mixed+collusion,equal-probes",A5 - A4,vs_previous,mttr_s,30,-6.099686890865026,paired t-test,2.564322823081413e-29,1.17958849861745e-27,-8.855994921661047
+"mixed+collusion,equal-probes",A5 - A4,vs_previous,availability,30,0.022799681110830805,paired t-test,2.1957554011774514e-31,1.0539625925651766e-29,10.453218585296852
+"mixed+collusion,equal-probes",A5 - A4,vs_previous,benign_loss_rate,30,-8.630435104251757e-05,paired t-test,0.03301365617064822,0.5282184987303715,-0.40873368776753377
+"mixed+collusion,equal-probes",A5 - A4,vs_previous,contamination_rate,30,0.0180930101381317,Wilcoxon signed-rank,8.291147751986402e-06,0.00015753180728774165,0.9875315290563583
+"mixed+collusion,equal-probes",A5 - A4,vs_previous,zone_mean_mae,30,0.011284122580152286,Wilcoxon signed-rank,3.5390257835388184e-08,7.7858567237854e-07,0.9076486709093146
+"mixed+collusion,equal-probes",A5 - A4,vs_previous,replay_success_rate,30,-0.0004837530195468028,paired t-test,0.27996248910966,1.0,-0.20100953007709058
+"mixed+collusion,equal-probes",A5 - A4,vs_previous,mttd_s,30,-6.419023519374284,paired t-test,5.810581764289063e-35,2.9052908821445314e-33,-13.912701079988326

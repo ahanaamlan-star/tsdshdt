@@ -1,0 +1,10 @@
+{
+ "suite": "ablation",
+ "seeds": 30,
+ "seed0": 1,
+ "runs": 180,
+ "wall_s": 62.1828773021698,
+ "command": "python -m experiments.run --suite ablation --seeds 30",
+ "time_model": "virtual clock; probe/restart/restore/replay durations are MODELLED (see config cost.*); checkpoint capture ms, trust-update ms and energy are MEASURED on this host",
+ "finished": true
+}

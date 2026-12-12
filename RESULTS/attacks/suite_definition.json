@@ -1,0 +1,124 @@
+{
+ "suite": "attacks",
+ "cells": [
+  {
+   "cell": "none",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "none"
+    }
+   },
+   "configs": [
+    "A2",
+    "A3"
+   ]
+  },
+  {
+   "cell": "single",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "single"
+    }
+   },
+   "configs": [
+    "A2",
+    "A3"
+   ]
+  },
+  {
+   "cell": "collusion",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "collusion"
+    }
+   },
+   "configs": [
+    "A2",
+    "A3"
+   ]
+  },
+  {
+   "cell": "badmouth",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "badmouth"
+    }
+   },
+   "configs": [
+    "A2",
+    "A3"
+   ]
+  },
+  {
+   "cell": "onoff",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "onoff"
+    }
+   },
+   "configs": [
+    "A2",
+    "A3"
+   ]
+  },
+  {
+   "cell": "highcompromised",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "highcompromised"
+    }
+   },
+   "configs": [
+    "A2",
+    "A3"
+   ]
+  },
+  {
+   "cell": "replay",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "replay"
+    }
+   },
+   "configs": [
+    "A2",
+    "A3"
+   ]
+  },
+  {
+   "cell": "poison_6sigma",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "poison",
+     "attack_intensity": 6.0
+    }
+   },
+   "configs": [
+    "A2",
+    "A3"
+   ]
+  },
+  {
+   "cell": "poison_2.5sigma",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "poison",
+     "attack_intensity": 2.5
+    }
+   },
+   "configs": [
+    "A2",
+    "A3"
+   ]
+  }
+ ]
+}

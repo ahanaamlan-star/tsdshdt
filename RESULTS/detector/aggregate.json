@@ -1,0 +1,132 @@
+{
+ "threshold": {
+  "precision": {
+   "n": 30,
+   "mean": 1.0,
+   "sd": 0.0,
+   "median": 1.0,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0
+  },
+  "recall": {
+   "n": 30,
+   "mean": 0.8638888888888889,
+   "sd": 0.05124565832153148,
+   "median": 0.8333333333333334,
+   "ci95_lo": 0.8447534455894203,
+   "ci95_hi": 0.8830243321883575
+  },
+  "f1": {
+   "n": 30,
+   "mean": 0.9262187088274044,
+   "sd": 0.028451934891538848,
+   "median": 0.9090909090909091,
+   "ci95_lo": 0.915594581736262,
+   "ci95_hi": 0.9368428359185469
+  },
+  "fpr": {
+   "n": 30,
+   "mean": 0.0,
+   "sd": 0.0,
+   "median": 0.0,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0
+  },
+  "detection_delay_s": {
+   "n": 30,
+   "mean": 5.033333333333333,
+   "sd": 0.5862407022030629,
+   "median": 5.0,
+   "ci95_lo": 4.8144274575133315,
+   "ci95_hi": 5.252239209153335
+  },
+  "cpu_ms_per_sample": {
+   "n": 30,
+   "mean": 0.0010569597222279804,
+   "sd": 0.0001915410171083353,
+   "median": 0.0009734408335286087,
+   "ci95_lo": 0.0009854371309988398,
+   "ci95_hi": 0.001128482313457121
+  },
+  "pooled": {
+   "precision": 1.0,
+   "recall": 0.8638888888888889,
+   "f1": 0.9269746646795828
+  }
+ },
+ "isolation_forest": {
+  "precision": {
+   "n": 30,
+   "mean": 0.3900245424178688,
+   "sd": 0.05058636140420096,
+   "median": 0.3935483870967742,
+   "ci95_lo": 0.3711352846332771,
+   "ci95_hi": 0.40891380020246054
+  },
+  "recall": {
+   "n": 30,
+   "mean": 1.0,
+   "sd": 0.0,
+   "median": 1.0,
+   "ci95_lo": 1.0,
+   "ci95_hi": 1.0
+  },
+  "f1": {
+   "n": 30,
+   "mean": 0.5593513323119569,
+   "sd": 0.05193993554894901,
+   "median": 0.5647840531561462,
+   "ci95_lo": 0.5399566416351591,
+   "ci95_hi": 0.5787460229887547
+  },
+  "fpr": {
+   "n": 30,
+   "mean": 0.17839506172839506,
+   "sd": 0.03734968085261491,
+   "median": 0.17129629629629628,
+   "ci95_lo": 0.16444846169207214,
+   "ci95_hi": 0.19234166176471798
+  },
+  "detection_delay_s": {
+   "n": 30,
+   "mean": 0.0,
+   "sd": 0.0,
+   "median": 0.0,
+   "ci95_lo": 0.0,
+   "ci95_hi": 0.0
+  },
+  "cpu_ms_per_sample": {
+   "n": 30,
+   "mean": 0.05726556722215213,
+   "sd": 0.015334613329627801,
+   "median": 0.05144364999978279,
+   "ci95_lo": 0.05153952850005655,
+   "ci95_hi": 0.06299160594424771
+  },
+  "pooled": {
+   "precision": 0.3837953091684435,
+   "recall": 1.0,
+   "f1": 0.5546995377503853
+  }
+ },
+ "resources": {
+  "threshold": {
+   "peak_py_mem_KB": 29.90625,
+   "joules": 0.28957725999999795,
+   "method": "ESTIMATE: process CPU-time x 10.0 W/core (assumption, not measured)",
+   "cpu_s": 0.028957725999999795
+  },
+  "isolation_forest": {
+   "peak_py_mem_KB": 487.193359375,
+   "joules": 8.883743229999999,
+   "method": "ESTIMATE: process CPU-time x 10.0 W/core (assumption, not measured)",
+   "cpu_s": 0.8883743229999999,
+   "includes_training": true
+  }
+ },
+ "lstm": {
+  "status": "NOT RUN",
+  "reason": "no deep-learning runtime in the build environment; LSTMDetector raises NotAvailable. Command to run once available is documented in README ('Optional modules')."
+ },
+ "unit": "5-second windows; label = window overlaps an injected CPU/memory pressure ramp; same windows for both detectors"
+}

@@ -1,0 +1,7 @@
+{
+ "suite": "detector",
+ "seeds": 30,
+ "finished": true,
+ "command": "python -m experiments.detector",
+ "time_model": "measured CPU time on this host; energy is an ESTIMATE unless RAPL is readable"
+}

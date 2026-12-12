@@ -1,0 +1,75 @@
+{
+ "suite": "ckpt_interval",
+ "cells": [
+  {
+   "cell": "tau=10",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "none",
+     "tau_chk_s": 10.0
+    }
+   },
+   "configs": [
+    "A1",
+    "A2"
+   ]
+  },
+  {
+   "cell": "tau=20",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "none",
+     "tau_chk_s": 20.0
+    }
+   },
+   "configs": [
+    "A1",
+    "A2"
+   ]
+  },
+  {
+   "cell": "tau=30",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "none",
+     "tau_chk_s": 30.0
+    }
+   },
+   "configs": [
+    "A1",
+    "A2"
+   ]
+  },
+  {
+   "cell": "tau=60",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "none",
+     "tau_chk_s": 60.0
+    }
+   },
+   "configs": [
+    "A1",
+    "A2"
+   ]
+  },
+  {
+   "cell": "tau=120",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "none",
+     "tau_chk_s": 120.0
+    }
+   },
+   "configs": [
+    "A1",
+    "A2"
+   ]
+  }
+ ]
+}

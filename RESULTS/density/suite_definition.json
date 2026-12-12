@@ -1,0 +1,57 @@
+{
+ "suite": "density",
+ "cells": [
+  {
+   "cell": "zone_size=4",
+   "overrides": {
+    "sim": {
+     "scenario": "none",
+     "attack": "collusion",
+     "zone_size": 4
+    }
+   },
+   "configs": [
+    "A5"
+   ]
+  },
+  {
+   "cell": "zone_size=8",
+   "overrides": {
+    "sim": {
+     "scenario": "none",
+     "attack": "collusion",
+     "zone_size": 8
+    }
+   },
+   "configs": [
+    "A5"
+   ]
+  },
+  {
+   "cell": "zone_size=16",
+   "overrides": {
+    "sim": {
+     "scenario": "none",
+     "attack": "collusion",
+     "zone_size": 16
+    }
+   },
+   "configs": [
+    "A5"
+   ]
+  },
+  {
+   "cell": "zone_size=32",
+   "overrides": {
+    "sim": {
+     "scenario": "none",
+     "attack": "collusion",
+     "zone_size": 32
+    }
+   },
+   "configs": [
+    "A5"
+   ]
+  }
+ ]
+}

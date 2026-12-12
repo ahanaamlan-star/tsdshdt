@@ -1,0 +1,90 @@
+{
+ "trust": {
+  "alpha": 0.6,
+  "lam": 0.02,
+  "history_n": 20,
+  "window_s": 5.0,
+  "omega": [
+   0.5,
+   0.25,
+   0.25
+  ],
+  "beta": [
+   0.4,
+   0.3,
+   0.3
+  ],
+  "gamma": 6.0,
+  "theta_ctx": 0.5,
+  "prior": 0.5,
+  "min_obs_conf": 3,
+  "recommender_cap": 0.35,
+  "aggregation": "trimmed",
+  "trim_frac": 0.2,
+  "theta_high": 0.7,
+  "theta_low": 0.4,
+  "release_margin": 0.1,
+  "rt_ref_ms": 40.0,
+  "z_soft": 2.0,
+  "z_hard": 5.0
+ },
+ "cost": {
+  "liveness_period_s": 10.0,
+  "liveness_threshold": 3,
+  "health_period_s": 2.0,
+  "health_threshold": 2,
+  "restart_s": 2.0,
+  "ready_s": 1.0,
+  "backoff_baseline": [
+   10.0,
+   20.0,
+   40.0
+  ],
+  "backoff_micro": [
+   1.0,
+   2.0
+  ],
+  "max_retries_before_escalation": 2,
+  "escalation_s": 8.0,
+  "restore_fixed_s": 0.2,
+  "restore_Bps": 200000000.0,
+  "replay_eps": 1500.0,
+  "verify_s": 0.3
+ },
+ "sim": {
+  "n_devices": 40,
+  "zone_size": 8,
+  "rate_hz": 1.0,
+  "duration_s": 300.0,
+  "tau_chk_s": 30.0,
+  "retention_s": 600.0,
+  "event_ttl_s": 600.0,
+  "deadline_s": 60.0,
+  "gap_timeout_s": 10.0,
+  "publisher_buffer_events": 100,
+  "scenario": "mixed",
+  "attack": "none",
+  "attack_frac": 0.2,
+  "attack_intensity": 6.0,
+  "attack_start_s": 60.0,
+  "checkpoint_task_records": 200,
+  "checkpoint_task_dims": 16,
+  "theta_health": 0.7,
+  "theta_low_health": 0.4,
+  "util_threshold": 0.6,
+  "delta_u": 0.12,
+  "retain_checkpoints": 3,
+  "corrupt_latest_checkpoint": false,
+  "dup_rate": 0.01,
+  "delay_rate": 0.01
+ },
+ "seeds": 30,
+ "configs": [
+  "A0",
+  "A1",
+  "A2",
+  "A3",
+  "A4",
+  "A5"
+ ]
+}

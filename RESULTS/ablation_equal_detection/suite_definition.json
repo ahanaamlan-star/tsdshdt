@@ -1,0 +1,26 @@
+{
+ "suite": "ablation_equal_detection",
+ "cells": [
+  {
+   "cell": "mixed+collusion,equal-probes",
+   "overrides": {
+    "sim": {
+     "scenario": "mixed",
+     "attack": "collusion"
+    },
+    "cost": {
+     "liveness_period_s": 2.0,
+     "liveness_threshold": 2
+    }
+   },
+   "configs": [
+    "A0",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  }
+ ]
+}

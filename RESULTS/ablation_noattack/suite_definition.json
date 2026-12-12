@@ -1,0 +1,22 @@
+{
+ "suite": "ablation_noattack",
+ "cells": [
+  {
+   "cell": "mixed",
+   "overrides": {
+    "sim": {
+     "scenario": "mixed",
+     "attack": "none"
+    }
+   },
+   "configs": [
+    "A0",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  }
+ ]
+}

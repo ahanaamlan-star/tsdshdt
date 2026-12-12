@@ -1,0 +1,22 @@
+{
+ "suite": "ablation",
+ "cells": [
+  {
+   "cell": "mixed+collusion",
+   "overrides": {
+    "sim": {
+     "scenario": "mixed",
+     "attack": "collusion"
+    }
+   },
+   "configs": [
+    "A0",
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "A5"
+   ]
+  }
+ ]
+}

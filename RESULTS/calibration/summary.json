@@ -1,0 +1,6 @@
+{
+ "suite": "calibration",
+ "finished": true,
+ "command": "python -m experiments.calibrate",
+ "time_model": "virtual clock simulator; trust metrics do not depend on modelled costs"
+}

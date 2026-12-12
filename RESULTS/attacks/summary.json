@@ -1,0 +1,10 @@
+{
+ "suite": "attacks",
+ "seeds": 30,
+ "seed0": 1,
+ "runs": 540,
+ "wall_s": 194.27184343338013,
+ "command": "python -m experiments.run --suite attacks --seeds 30",
+ "time_model": "virtual clock; probe/restart/restore/replay durations are MODELLED (see config cost.*); checkpoint capture ms, trust-update ms and energy are MEASURED on this host",
+ "finished": true
+}

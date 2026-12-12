@@ -1,0 +1,10 @@
+{
+ "suite": "ckpt_interval",
+ "seeds": 30,
+ "seed0": 1,
+ "runs": 300,
+ "wall_s": 84.88709449768066,
+ "command": "python -m experiments.run --suite ckpt_interval --seeds 30",
+ "time_model": "virtual clock; probe/restart/restore/replay durations are MODELLED (see config cost.*); checkpoint capture ms, trust-update ms and energy are MEASURED on this host",
+ "finished": true
+}
