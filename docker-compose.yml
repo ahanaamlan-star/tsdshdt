@@ -1,0 +1,64 @@
+# TSD-SHDT demonstrator.  Start:  docker compose up --build      Dashboard: http://localhost:8080
+# SECURITY: the backend mounts /var/run/docker.sock so the container-healer can restart ONLY the container named `tsd-dt-worker`
+# (hard-coded allow-list in backend/app/runtime.py; no container name or command is accepted from the UI/API). Mounting the Docker
+# socket still grants root-equivalent control of the host to that container: use on an isolated local development machine only.
+name: tsd-shdt
+
+x-backend: &backend
+  build: { context: ., dockerfile: deploy/Dockerfile.backend }
+  restart: "no"
+
+services:
+  mqtt-broker:
+    image: eclipse-mosquitto:2
+    container_name: tsd-mqtt-broker
+    volumes:
+      - ./deploy/mosquitto/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - broker-data:/mosquitto/data
+    ports: ["1883:1883"]
+    healthcheck: { test: ["CMD-SHELL", "mosquitto_sub -t '$$SYS/broker/uptime' -C 1 -W 3 || exit 1"], interval: 5s, timeout: 5s, retries: 10 }
+
+  dt-worker:
+    <<: *backend
+    container_name: tsd-dt-worker           # the ONLY container the healer may control
+    command: ["python", "-m", "app.worker", "--host", "0.0.0.0", "--port", "9100"]
+    expose: ["9100"]
+    healthcheck: { test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:9100/health', timeout=2)"], interval: 5s, timeout: 3s, retries: 5 }
+
+  backend:
+    <<: *backend
+    container_name: tsd-backend
+    depends_on: { mqtt-broker: { condition: service_healthy }, dt-worker: { condition: service_healthy } }
+    environment:
+      TSD_RUNTIME: docker
+      TSD_WORKER_HOST: dt-worker
+      TSD_WORKER_PORT: "9100"
+      TSD_MQTT_HOST: mqtt-broker
+      TSD_SIM_HOST: sensor-simulator
+      TSD_SIM_PORT: "9300"
+      TSD_CONFIG_NAME: A5
+    volumes:
+      - event-db:/data
+      - checkpoints:/data/checkpoints        # checkpoints live on their own volume, outside the worker container
+      - results:/app/RESULTS
+      - /var/run/docker.sock:/var/run/docker.sock
+    ports: ["8000:8000"]
+
+  sensor-simulator:
+    <<: *backend
+    container_name: tsd-sensor-simulator
+    depends_on: { mqtt-broker: { condition: service_healthy } }
+    command: ["python", "-m", "app.simulator", "--port", "9300", "--seed", "1", "--mqtt-host", "mqtt-broker"]
+    expose: ["9300"]
+
+  frontend:
+    build: { context: ., dockerfile: deploy/Dockerfile.frontend }
+    container_name: tsd-frontend
+    depends_on: [backend]
+    ports: ["8080:80"]
+
+volumes:
+  broker-data:
+  event-db:
+  checkpoints:
+  results:
