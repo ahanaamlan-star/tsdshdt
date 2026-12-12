@@ -1,0 +1,6 @@
+{
+ "suite": "scaling",
+ "finished": true,
+ "command": "python -m experiments.scaling",
+ "time_model": "measured wall clock"
+}

@@ -1,0 +1,65 @@
+{
+ "suite": "event_rate",
+ "cells": [
+  {
+   "cell": "rate=0.5Hz",
+   "overrides": {
+    "sim": {
+     "scenario": "mixed",
+     "attack": "none",
+     "rate_hz": 0.5
+    }
+   },
+   "configs": [
+    "A0",
+    "A2",
+    "A5"
+   ]
+  },
+  {
+   "cell": "rate=1Hz",
+   "overrides": {
+    "sim": {
+     "scenario": "mixed",
+     "attack": "none",
+     "rate_hz": 1.0
+    }
+   },
+   "configs": [
+    "A0",
+    "A2",
+    "A5"
+   ]
+  },
+  {
+   "cell": "rate=2Hz",
+   "overrides": {
+    "sim": {
+     "scenario": "mixed",
+     "attack": "none",
+     "rate_hz": 2.0
+    }
+   },
+   "configs": [
+    "A0",
+    "A2",
+    "A5"
+   ]
+  },
+  {
+   "cell": "rate=4Hz",
+   "overrides": {
+    "sim": {
+     "scenario": "mixed",
+     "attack": "none",
+     "rate_hz": 4.0
+    }
+   },
+   "configs": [
+    "A0",
+    "A2",
+    "A5"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "rows": [
+  {
+   "devices": 100,
+   "trust_update_ms": 1.69647999996414,
+   "trust_update_us_per_device": 16.9647999996414,
+   "checkpoint_bytes": 20972,
+   "checkpoint_capture_ms": 4.094333000011829,
+   "checkpoint_restore_ms": 0.7034389998352708,
+   "ingress_memory_eps": 82694.99447651366
+  },
+  {
+   "devices": 500,
+   "trust_update_ms": 11.97627866675551,
+   "trust_update_us_per_device": 23.95255733351102,
+   "checkpoint_bytes": 51472,
+   "checkpoint_capture_ms": 6.911854999998468,
+   "checkpoint_restore_ms": 2.143460000070263,
+   "ingress_memory_eps": 79238.99157754642
+  },
+  {
+   "devices": 1000,
+   "trust_update_ms": 17.667913666779594,
+   "trust_update_us_per_device": 17.667913666779594,
+   "checkpoint_bytes": 89840,
+   "checkpoint_capture_ms": 7.405612999946243,
+   "checkpoint_restore_ms": 2.3156160000326054,
+   "ingress_memory_eps": 106287.01172818163
+  },
+  {
+   "devices": 5000,
+   "trust_update_ms": 103.29319899998761,
+   "trust_update_us_per_device": 20.658639799997523,
+   "checkpoint_bytes": 403840,
+   "checkpoint_capture_ms": 30.961210999976174,
+   "checkpoint_restore_ms": 12.5133569999889,
+   "ingress_memory_eps": 77386.63956194744
+  },
+  {
+   "devices": 10000,
+   "trust_update_ms": 211.70938700000383,
+   "trust_update_us_per_device": 21.170938700000384,
+   "checkpoint_bytes": 798842,
+   "checkpoint_capture_ms": 45.21912599989264,
+   "checkpoint_restore_ms": 18.613949999917168,
+   "ingress_memory_eps": 70653.81649908723
+  }
+ ],
+ "sqlite_durable_ingest_eps": 5697.330318182431,
+ "note": "component micro-benchmarks on this host (single Python process); not end-to-end 10k-device runs"
+}

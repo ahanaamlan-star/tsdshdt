@@ -1,0 +1,10 @@
+{
+ "suite": "retention",
+ "seeds": 30,
+ "seed0": 1,
+ "runs": 240,
+ "wall_s": 174.95421242713928,
+ "command": "python -m experiments.run --suite retention --seeds 30",
+ "time_model": "virtual clock; probe/restart/restore/replay durations are MODELLED (see config cost.*); checkpoint capture ms, trust-update ms and energy are MEASURED on this host",
+ "finished": true
+}

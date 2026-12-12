@@ -1,0 +1,15 @@
+cell,comparison,kind,metric,n_pairs,mean_diff,test,p,p_holm,dz
+devices=100,A5 - A2,vs_first,mttr_s,5,-24.562799999999996,Wilcoxon signed-rank,0.0625,0.75,-3.2125385035737892
+devices=100,A5 - A2,vs_first,availability,5,0.20468999999999998,Wilcoxon signed-rank,0.0625,0.75,3.21253850357379
+devices=100,A5 - A2,vs_first,benign_loss_rate,5,0.0,identical,1.0,1.0,0.0
+devices=100,A5 - A2,vs_first,contamination_rate,0,nan,none,nan,nan,nan
+devices=100,A5 - A2,vs_first,zone_mean_mae,5,2.404905117862792e-15,identical,1.0,1.0,0.0
+devices=100,A5 - A2,vs_first,replay_success_rate,5,0.0,identical,1.0,1.0,0.0
+devices=100,A5 - A2,vs_first,mttd_s,5,-21.2,Wilcoxon signed-rank,0.0625,0.75,-5.835107955169711
+devices=500,A5 - A2,vs_first,mttr_s,5,-34.45653333333333,Wilcoxon signed-rank,0.0625,0.75,-6.621741082092841
+devices=500,A5 - A2,vs_first,availability,5,0.2871377777777777,Wilcoxon signed-rank,0.0625,0.75,6.621741082092838
+devices=500,A5 - A2,vs_first,benign_loss_rate,5,-0.0006829096906387515,Wilcoxon signed-rank,0.0625,0.75,-3.3809413748716977
+devices=500,A5 - A2,vs_first,contamination_rate,0,nan,none,nan,nan,nan
+devices=500,A5 - A2,vs_first,zone_mean_mae,5,-0.0009010926165162105,Wilcoxon signed-rank,0.0625,0.75,-4.735911358037767
+devices=500,A5 - A2,vs_first,replay_success_rate,5,0.0005962543544404842,Wilcoxon signed-rank,0.125,0.75,1.2245022481025691
+devices=500,A5 - A2,vs_first,mttd_s,5,-21.6,Wilcoxon signed-rank,0.0625,0.75,-6.037383539249433

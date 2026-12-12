@@ -1,0 +1,10 @@
+{
+ "suite": "devices",
+ "seeds": 5,
+ "seed0": 1,
+ "runs": 20,
+ "wall_s": 24.123130083084106,
+ "command": "python -m experiments.run --suite devices --seeds 5",
+ "time_model": "virtual clock; probe/restart/restore/replay durations are MODELLED (see config cost.*); checkpoint capture ms, trust-update ms and energy are MEASURED on this host",
+ "finished": true
+}

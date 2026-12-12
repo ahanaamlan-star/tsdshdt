@@ -1,0 +1,47 @@
+{
+ "suite": "partition",
+ "cells": [
+  {
+   "cell": "buffer=10",
+   "overrides": {
+    "sim": {
+     "scenario": "partition_crash",
+     "attack": "none",
+     "publisher_buffer_events": 10
+    }
+   },
+   "configs": [
+    "A2",
+    "A5"
+   ]
+  },
+  {
+   "cell": "buffer=40",
+   "overrides": {
+    "sim": {
+     "scenario": "partition_crash",
+     "attack": "none",
+     "publisher_buffer_events": 40
+    }
+   },
+   "configs": [
+    "A2",
+    "A5"
+   ]
+  },
+  {
+   "cell": "buffer=100",
+   "overrides": {
+    "sim": {
+     "scenario": "partition_crash",
+     "attack": "none",
+     "publisher_buffer_events": 100
+    }
+   },
+   "configs": [
+    "A2",
+    "A5"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "suite": "retention",
+ "cells": [
+  {
+   "cell": "retention=60",
+   "overrides": {
+    "sim": {
+     "scenario": "long_outage",
+     "attack": "none",
+     "retention_s": 60.0,
+     "duration_s": 700.0
+    }
+   },
+   "configs": [
+    "A2",
+    "A5"
+   ]
+  },
+  {
+   "cell": "retention=120",
+   "overrides": {
+    "sim": {
+     "scenario": "long_outage",
+     "attack": "none",
+     "retention_s": 120.0,
+     "duration_s": 700.0
+    }
+   },
+   "configs": [
+    "A2",
+    "A5"
+   ]
+  },
+  {
+   "cell": "retention=300",
+   "overrides": {
+    "sim": {
+     "scenario": "long_outage",
+     "attack": "none",
+     "retention_s": 300.0,
+     "duration_s": 700.0
+    }
+   },
+   "configs": [
+    "A2",
+    "A5"
+   ]
+  },
+  {
+   "cell": "retention=600",
+   "overrides": {
+    "sim": {
+     "scenario": "long_outage",
+     "attack": "none",
+     "retention_s": 600.0,
+     "duration_s": 700.0
+    }
+   },
+   "configs": [
+    "A2",
+    "A5"
+   ]
+  }
+ ]
+}

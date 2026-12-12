@@ -1,0 +1,233 @@
+{
+ "suite": "trust_weights",
+ "cells": [
+  {
+   "cell": "omega=(0.5, 0.25, 0.25)",
+   "overrides": {
+    "sim": {
+     "scenario": "none",
+     "attack": "collusion"
+    },
+    "trust": {
+     "omega": [
+      0.5,
+      0.25,
+      0.25
+     ]
+    }
+   },
+   "configs": [
+    "A5"
+   ]
+  },
+  {
+   "cell": "omega=(0.5, 0.25, 0.25)",
+   "overrides": {
+    "sim": {
+     "scenario": "none",
+     "attack": "onoff"
+    },
+    "trust": {
+     "omega": [
+      0.5,
+      0.25,
+      0.25
+     ]
+    }
+   },
+   "configs": [
+    "A5"
+   ]
+  },
+  {
+   "cell": "omega=(0.5, 0.25, 0.25)",
+   "overrides": {
+    "sim": {
+     "scenario": "none",
+     "attack": "badmouth"
+    },
+    "trust": {
+     "omega": [
+      0.5,
+      0.25,
+      0.25
+     ]
+    }
+   },
+   "configs": [
+    "A5"
+   ]
+  },
+  {
+   "cell": "omega=(0.34, 0.33, 0.33)",
+   "overrides": {
+    "sim": {
+     "scenario": "none",
+     "attack": "collusion"
+    },
+    "trust": {
+     "omega": [
+      0.34,
+      0.33,
+      0.33
+     ]
+    }
+   },
+   "configs": [
+    "A5"
+   ]
+  },
+  {
+   "cell": "omega=(0.34, 0.33, 0.33)",
+   "overrides": {
+    "sim": {
+     "scenario": "none",
+     "attack": "onoff"
+    },
+    "trust": {
+     "omega": [
+      0.34,
+      0.33,
+      0.33
+     ]
+    }
+   },
+   "configs": [
+    "A5"
+   ]
+  },
+  {
+   "cell": "omega=(0.34, 0.33, 0.33)",
+   "overrides": {
+    "sim": {
+     "scenario": "none",
+     "attack": "badmouth"
+    },
+    "trust": {
+     "omega": [
+      0.34,
+      0.33,
+      0.33
+     ]
+    }
+   },
+   "configs": [
+    "A5"
+   ]
+  },
+  {
+   "cell": "omega=(0.7, 0.15, 0.15)",
+   "overrides": {
+    "sim": {
+     "scenario": "none",
+     "attack": "collusion"
+    },
+    "trust": {
+     "omega": [
+      0.7,
+      0.15,
+      0.15
+     ]
+    }
+   },
+   "configs": [
+    "A5"
+   ]
+  },
+  {
+   "cell": "omega=(0.7, 0.15, 0.15)",
+   "overrides": {
+    "sim": {
+     "scenario": "none",
+     "attack": "onoff"
+    },
+    "trust": {
+     "omega": [
+      0.7,
+      0.15,
+      0.15
+     ]
+    }
+   },
+   "configs": [
+    "A5"
+   ]
+  },
+  {
+   "cell": "omega=(0.7, 0.15, 0.15)",
+   "overrides": {
+    "sim": {
+     "scenario": "none",
+     "attack": "badmouth"
+    },
+    "trust": {
+     "omega": [
+      0.7,
+      0.15,
+      0.15
+     ]
+    }
+   },
+   "configs": [
+    "A5"
+   ]
+  },
+  {
+   "cell": "omega=(0.3, 0.5, 0.2)",
+   "overrides": {
+    "sim": {
+     "scenario": "none",
+     "attack": "collusion"
+    },
+    "trust": {
+     "omega": [
+      0.3,
+      0.5,
+      0.2
+     ]
+    }
+   },
+   "configs": [
+    "A5"
+   ]
+  },
+  {
+   "cell": "omega=(0.3, 0.5, 0.2)",
+   "overrides": {
+    "sim": {
+     "scenario": "none",
+     "attack": "onoff"
+    },
+    "trust": {
+     "omega": [
+      0.3,
+      0.5,
+      0.2
+     ]
+    }
+   },
+   "configs": [
+    "A5"
+   ]
+  },
+  {
+   "cell": "omega=(0.3, 0.5, 0.2)",
+   "overrides": {
+    "sim": {
+     "scenario": "none",
+     "attack": "badmouth"
+    },
+    "trust": {
+     "omega": [
+      0.3,
+      0.5,
+      0.2
+     ]
+    }
+   },
+   "configs": [
+    "A5"
+   ]
+  }
+ ]
+}

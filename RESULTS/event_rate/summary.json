@@ -1,0 +1,10 @@
+{
+ "suite": "event_rate",
+ "seeds": 30,
+ "seed0": 1,
+ "runs": 360,
+ "wall_s": 205.8627142906189,
+ "command": "python -m experiments.run --suite event_rate --seeds 30",
+ "time_model": "virtual clock; probe/restart/restore/replay durations are MODELLED (see config cost.*); checkpoint capture ms, trust-update ms and energy are MEASURED on this host",
+ "finished": true
+}

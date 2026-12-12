@@ -1,0 +1,56 @@
+{
+ "suite": "replay_constrained",
+ "cells": [
+  {
+   "cell": "replay_eps=1500_ttl=600",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "collusion",
+     "event_ttl_s": 600.0
+    },
+    "cost": {
+     "replay_eps": 1500.0
+    }
+   },
+   "configs": [
+    "A2",
+    "A3"
+   ]
+  },
+  {
+   "cell": "replay_eps=60_ttl=60",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "collusion",
+     "event_ttl_s": 60.0
+    },
+    "cost": {
+     "replay_eps": 60.0
+    }
+   },
+   "configs": [
+    "A2",
+    "A3"
+   ]
+  },
+  {
+   "cell": "replay_eps=40_ttl=40",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "collusion",
+     "event_ttl_s": 40.0
+    },
+    "cost": {
+     "replay_eps": 40.0
+    }
+   },
+   "configs": [
+    "A2",
+    "A3"
+   ]
+  }
+ ]
+}

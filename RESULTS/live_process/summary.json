@@ -1,0 +1,10 @@
+{
+ "suite": "live_process",
+ "seeds": 3,
+ "runs": 18,
+ "finished": true,
+ "command": "python -m experiments.live_run --seeds 3",
+ "attack": "none",
+ "time_model": "REAL wall-clock on this host with a real worker OS process (SIGKILL). Probe timings are live-demo settings: baseline liveness 3 s x 3, micro health 1 s x 2. Process-level, not container-level.",
+ "caveat": "few seeds; single kill per run; synthetic sensor streams; amqtt/Docker not involved in these runs"
+}

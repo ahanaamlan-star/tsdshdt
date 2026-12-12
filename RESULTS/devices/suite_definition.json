@@ -1,0 +1,35 @@
+{
+ "suite": "devices",
+ "cells": [
+  {
+   "cell": "devices=100",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "none",
+     "n_devices": 100,
+     "duration_s": 120.0
+    }
+   },
+   "configs": [
+    "A2",
+    "A5"
+   ]
+  },
+  {
+   "cell": "devices=500",
+   "overrides": {
+    "sim": {
+     "scenario": "crash_only",
+     "attack": "none",
+     "n_devices": 500,
+     "duration_s": 120.0
+    }
+   },
+   "configs": [
+    "A2",
+    "A5"
+   ]
+  }
+ ]
+}
