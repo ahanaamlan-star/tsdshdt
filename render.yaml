@@ -1,0 +1,16 @@
+# Render Blueprint: the REAL backend (broker + simulator + worker + API) as one Docker web service.
+services:
+  - type: web
+    name: tsd-shdt-backend
+    runtime: docker
+    dockerfilePath: ./deploy/Dockerfile.allinone
+    dockerContext: .
+    plan: starter            # free instances sleep and have little CPU; use at least starter for sensible timings
+    healthCheckPath: /api/health
+    envVars:
+      - key: TSD_CORS_ORIGINS
+        value: https://YOUR-SITE.netlify.app     # exact Netlify origin, no trailing slash
+      - key: TSD_API_TOKEN
+        generateValue: true                      # shown in the Render dashboard; paste it into the dashboard's "API key" box
+      - key: TSD_CONFIG_NAME
+        value: A5
