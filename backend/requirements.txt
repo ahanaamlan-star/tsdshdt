@@ -1,0 +1,10 @@
+fastapi==0.167.0
+uvicorn==0.54.0
+pydantic==2.13.5
+SQLAlchemy==2.1.10
+paho-mqtt==2.2.0
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+PyYAML==6.0.3

@@ -1,0 +1,23 @@
+# Demonstrator defaults. NONE of these numbers is a calibrated scientific value; see RESEARCH_VALIDATION.md.
+sim:
+  n_devices: 40
+  zone_size: 8
+  rate_hz: 1.0
+  duration_s: 300.0
+  tau_chk_s: 30.0
+  retention_s: 600.0
+  event_ttl_s: 600.0
+  publisher_buffer_events: 100
+  scenario: mixed
+  attack: none
+trust:
+  theta_high: 0.7      # demonstrator default (NOT calibrated)
+  theta_low: 0.4       # demonstrator default (NOT calibrated)
+  aggregation: trimmed
+cost:                  # MODELLED durations for the virtual-clock simulator only
+  liveness_period_s: 10.0
+  liveness_threshold: 3
+  health_period_s: 2.0
+  health_threshold: 2
+  restart_s: 2.0
+  replay_eps: 1500.0

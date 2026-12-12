@@ -1,0 +1,13 @@
+# One image for backend (ingress/orchestrator/API), dt-worker, sensor-simulator, experiments and tests.
+FROM python:3.12-slim
+ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PIP_NO_CACHE_DIR=1
+WORKDIR /app
+COPY backend/requirements-dev.txt backend/requirements.txt backend/
+RUN pip install -r backend/requirements-dev.txt
+COPY backend backend
+COPY experiments experiments
+COPY configs configs
+COPY RESULTS RESULTS
+ENV PYTHONPATH=/app/backend:/app TSD_DATA_DIR=/data TSD_RESULTS_DIR=/app/RESULTS TSD_CONFIG=/app/configs/default.yaml
+WORKDIR /app/backend
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
