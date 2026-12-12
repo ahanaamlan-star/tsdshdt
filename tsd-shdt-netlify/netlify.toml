@@ -1,0 +1,19 @@
+[build]
+  command = "bash netlify/build.sh"
+  publish = "netlify/public"
+
+[build.environment]
+  NODE_VERSION = "22"
+  PYTHON_VERSION = "3.12"
+
+# ---- Option B: connect the dashboard to a backend you host yourself (VPS / Render / Fly / Docker host) ----
+# Replace the `_redirects` file in netlify/ with the lines below (keep `/* /index.html 200` last), then redeploy.
+# Netlify proxy rewrites cannot hold open Server-Sent-Events for long, so the live status falls back to short reconnects.
+#   /api/*   https://YOUR-BACKEND-HOST/api/:splat   200
+# Secure the backend yourself (HTTPS, auth, CORS not needed because of the proxy). Do NOT expose a backend that mounts docker.sock publicly.
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"

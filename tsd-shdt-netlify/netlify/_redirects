@@ -1,0 +1,4 @@
+# Static demo mode: results come from files; live endpoints answer with a clear "no backend" message.
+/api/results           /results-index.json        200
+/api/*                 /no-backend.json           200
+/*                     /index.html                200
